@@ -1,1 +1,3 @@
-Welcome to the wiki wiki! It has been started at 9-Sep-2022
+Welcome to the wiki! It has been started on 9-Sep-2022.
+
+The main goal to keep useful information close and handy
