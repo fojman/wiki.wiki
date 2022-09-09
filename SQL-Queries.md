@@ -10,3 +10,4 @@ go
 ALTER ROLE [db_owner] ADD MEMBER [LOGIN]
 go
 ```
+* Dump/restore SQL srv dbs [SO](https://stackoverflow.com/questions/1126571/import-export-database-with-sql-server-server-management-studio)
