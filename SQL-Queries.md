@@ -24,3 +24,12 @@ WHERE database_id  = db_id('MyDB')
 
 EXEC(@kill);
 ```
+* restore DB from BAK file
+```sql
+use [master];
+
+RESTORE DATABASE [eBate-Personal-Info-Prd-Savers]
+FROM DISK = 'E:/1/sql_back/eBate-Personal-Info-Prd-Savers_9Sep.bak'
+WITH REPLACE
+---
+```
